@@ -1,0 +1,61 @@
+<!-- 
+    Lookbook Interactive Size Widget 
+    Integrate this snippet into your Lookbook section.
+    Requires: lookbook-size-calc.css and lookbook-size-calc.js
+-->
+
+<div id="lb-backdrop"></div>
+
+<div class="lb-widget-wrapper">
+    <div id="lb-main-widget" class="lb-widget-box">
+        <!-- Initial Icon/Trigger -->
+        <div class="lb-widget-trigger">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+            </svg>
+            Find My Size
+        </div>
+
+        <!-- Expanded Form -->
+        <div class="lb-widget-form">
+            <div class="flex justify-between items-center mb-8"
+                style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 32px;">
+                <h4
+                    style="margin: 0; font-size: 10px; text-transform: uppercase; letter-spacing: 0.3em; font-weight: 900; color: rgba(255,255,255,0.4);">
+                    Size Profiler</h4>
+                <button id="lb-widget-close"
+                    style="background: none; border: none; cursor: pointer; padding: 8px; color: rgba(255,255,255,0.2); transition: color 0.3s ease;">
+                    <svg xmlns="http://www.w3.org/2000/svg" style="height: 24px; width: 24px;" fill="none"
+                        viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="lb-input-group">
+                <label class="lb-input-label">Weight (kg)</label>
+                <input type="number" id="lb-w-input" placeholder="e.g. 75" inputmode="decimal" class="lb-input">
+            </div>
+
+            <div class="lb-input-group">
+                <label class="lb-input-label">Height (cm)</label>
+                <input type="number" id="lb-h-input" placeholder="e.g. 180" inputmode="decimal" class="lb-input">
+            </div>
+
+            <button id="lb-run-calc" class="lb-calc-btn">Analyze Fit</button>
+
+            <!-- Micro-interaction Animation -->
+            <div id="lb-loader" class="lb-loading-shimmer"></div>
+
+            <div id="lb-final-result" class="lb-result-reveal">
+                <span
+                    style="font-size: 10px; text-transform: uppercase; letter-spacing: 0.1em; color: rgba(255,255,255,0.4); display: block;">Your
+                    Ideal Size</span>
+                <span id="lb-size-val" class="lb-size-text">L</span>
+            </div>
+        </div>
+    </div>
+</div>
